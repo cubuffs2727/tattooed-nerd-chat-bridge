@@ -1,0 +1,9 @@
+import fs from 'node:fs';import path from 'node:path';
+import {validateConfig} from '../src/config.js';import {requiredScopes} from '../src/provider-access.js';
+export const clone=structuredClone;
+export const fixtureConfig=()=>load();
+function load(){const c=JSON.parse(fs.readFileSync(process.env.TN_BRIDGE_CONFIG));return validateConfig(c,{baseDir:path.dirname(process.env.TN_BRIDGE_CONFIG)});}
+export function memoryStore(initial={}){const data=clone(initial),writes=[];return {data,writes,read:(name,fallback)=>clone(data[name]??fallback),save:(name,value)=>{data[name]=clone(value);writes.push({name,value:clone(value)});}};}
+export function enrolled(config){const s=memoryStore({'users':{},'zoom-users':{}});for(let n=0;n<config.users.length;n++){const u=config.users[n],id=n===0?'cccccccc-3333-4333-8333-333333333333':'dddddddd-4444-4444-8444-444444444444';s.data.users[id]={id,userPrincipalName:u.microsoftEmail,displayName:u.displayName,tenantId:config.microsoft.tenantId,clientId:config.microsoft.clientId,expiresAt:Date.now()+3600000,tokens:{access_token:'ms-fixture-'+n,refresh_token:'ms-refresh-'+n,token_type:'Bearer',scope:requiredScopes(config,'ms',u).filter(s=>s!=='offline_access').join(' ')}};s.data['zoom-users']['z-'+n]={id:'z-'+n,email:u.zoomEmail,clientId:config.zoom.clientId,web:config.zoom.oauthMode==='confidential',expiresAt:Date.now()+3600000,tokens:{access_token:'zoom-fixture-'+n,refresh_token:'zoom-refresh-'+n,token_type:'Bearer',scope:requiredScopes(config,'zoom',u).join(' ')}};}return s;}
+export function fakeRuntime(){let running=false;const calls=[];return {calls,start:async()=>{running=true;calls.push('start');},stop:()=>{running=false;calls.push('stop');},status:()=>({enabled:running,running,busy:false,error:null,listErrors:[],features:{busy:false}})};}
+export const json=v=>Response.json(v);
