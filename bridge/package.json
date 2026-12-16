@@ -1,0 +1,14 @@
+{
+  "name":"tattooed-nerd-chat-bridge",
+  "version":"0.1.0",
+  "private":true,
+  "type":"module",
+  "description":"Configurable two-user Teams and Zoom bridge for private pilot installations",
+  "engines":{"node":">=22"},
+  "scripts":{
+    "start":"node bin/bridge.mjs serve",
+    "init":"node bin/bridge.mjs init",
+    "check":"node bin/bridge.mjs check",
+    "test":"node --import ./test/setup.js --test test/*.test.js"
+  }
+}

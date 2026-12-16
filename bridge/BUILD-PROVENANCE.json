@@ -1,0 +1,113 @@
+{
+  "version": "0.1.0",
+  "sources": {
+    "calendar-priority.js": {
+      "upstreamSHA256": "1c61c25e629804b70dd0a79253659609452709b0fa97da635c62bf5d752c3fc9",
+      "packagedSHA256": "bb6b50fac9116a0d7c4d6e73223d3ef178c32bd836a377b53c2ac41178437836"
+    },
+    "channel-io.js": {
+      "upstreamSHA256": "bb212f9bc02e54576e22b65223269bb36fb53a805a0fdcc30fc9d73b63fa217b",
+      "packagedSHA256": "bb212f9bc02e54576e22b65223269bb36fb53a805a0fdcc30fc9d73b63fa217b"
+    },
+    "cloud-references.js": {
+      "upstreamSHA256": "c8101c8d30cc6bfc32205e85b2492c76bbefa6edf105fce21e7ea82562038a98",
+      "packagedSHA256": "c8101c8d30cc6bfc32205e85b2492c76bbefa6edf105fce21e7ea82562038a98"
+    },
+    "dm-teams-preparation.js": {
+      "upstreamSHA256": "45a0ab9492a3d28842e74b59d315b48bfa0988fd8cdbe7e85a3f2dee5c1c8360",
+      "packagedSHA256": "45a0ab9492a3d28842e74b59d315b48bfa0988fd8cdbe7e85a3f2dee5c1c8360"
+    },
+    "dm-zoom-preparation.js": {
+      "upstreamSHA256": "c6f3e1a393a3bad7b0e78036d4c866ccd9d8bf8584af6084af43876a0753bcc1",
+      "packagedSHA256": "c6f3e1a393a3bad7b0e78036d4c866ccd9d8bf8584af6084af43876a0753bcc1"
+    },
+    "files.js": {
+      "upstreamSHA256": "2979afb97b4d99c545c8dec035ab05f40fcecb4c792dd0a89742c91c101a00a7",
+      "packagedSHA256": "e61523da67ecba72c4d415d1d27c536f714f2bad9c0ba845ec1fa2db16980b32"
+    },
+    "fresh-auxiliary.js": {
+      "upstreamSHA256": "9500d6984b788276d4f19527694eec4202b5d46947de810b423abc0932e6c0fa",
+      "packagedSHA256": "74a6b38b73843c7d853c54530b2a313ff9fc0d10dd7b14b8a1350337c55cf36f"
+    },
+    "fresh-forwarder.js": {
+      "upstreamSHA256": "bda3a958cb534007b3fa092f3be60cad345b9e005afa7099f1e833c5af0ec26d",
+      "packagedSHA256": "8eba264588c85215b5ad4ed137cd64252d68ca2ea38ddb19d1b3f619a5669801"
+    },
+    "fresh-gif-direct.js": {
+      "upstreamSHA256": "7cb976b194fdeb5b58f907584a580cf06784f8eb716e6366cd234943206c30b6",
+      "packagedSHA256": "7cb976b194fdeb5b58f907584a580cf06784f8eb716e6366cd234943206c30b6"
+    },
+    "fresh-gif-upload.js": {
+      "upstreamSHA256": "aab963dab67a4320c44c796a310b4c0cede3d25807f09cf4a37a233978952e1f",
+      "packagedSHA256": "aab963dab67a4320c44c796a310b4c0cede3d25807f09cf4a37a233978952e1f"
+    },
+    "fresh-native-files.js": {
+      "upstreamSHA256": "dea614b7a9fda85bf75ea09a642c9699efa54fa9e153009992a80fd7b3033d70",
+      "packagedSHA256": "d732f2cd4056d7d5c5416999106db912cfd539a093954a74f4002f5e7046aa7c"
+    },
+    "fresh-office-preview.js": {
+      "upstreamSHA256": "185c791d5cc8fa6e5e397c736d647eb9a63c1405b42fe1cf79342556e7e4e90f",
+      "packagedSHA256": "063a1ab7adf2908a5788d64d2a7a7a2088f0e2732b9e121b207cb4089a92e03a"
+    },
+    "fresh-presence.js": {
+      "upstreamSHA256": "88ed452d1dd25e9b1efd32cece7406fa09eda090aa55a0cf306ab26082200580",
+      "packagedSHA256": "186d1011668f0b674cc1fdf934cfdb0b5ee37794b76cde046578354f744c880b"
+    },
+    "fresh-reactions.js": {
+      "upstreamSHA256": "bee4554418cc46540a90004d9419f5702afd93237962d680783fd357a01b28bb",
+      "packagedSHA256": "4a32b8adcb9c2409c8196b9301150acf66d2c1304d369f4b25865f4723f33328"
+    },
+    "fresh-service.js": {
+      "upstreamSHA256": "8d81ecd814002f372691d9f0e6dabbd31c96f79f7aac8ef96d0e883edde6593f",
+      "packagedSHA256": "4c587efef132a63c591360ba5735dfb5e3c712ec6865b7ed0fe6696f0e6e57e7"
+    },
+    "fresh-storage.js": {
+      "upstreamSHA256": "1fc2d132c400d3e4fa539735e9fc71e3a017a549b376ea8e3396470352dcbbf1",
+      "packagedSHA256": "e3c0447e5b8c67a049e494cd0a254ab07c9da289670b34eb88110e43653d3f49"
+    },
+    "giphy.js": {
+      "upstreamSHA256": "2bac6cf8033a77a85c3d1c03e6680e9069900870bd5e0fd0478d259a2560f005",
+      "packagedSHA256": "2bac6cf8033a77a85c3d1c03e6680e9069900870bd5e0fd0478d259a2560f005"
+    },
+    "markup.py": {
+      "upstreamSHA256": "dcddb80b2b893d3af0884cfec5ffe0017bbc29cfc1f382b8d595c86523d30d3f",
+      "packagedSHA256": "dcddb80b2b893d3af0884cfec5ffe0017bbc29cfc1f382b8d595c86523d30d3f"
+    },
+    "native-image-decoder.swift": {
+      "upstreamSHA256": "b1023097ae6c0e3c2b4d707bb557865e70538c3beb937f44c295259a067f6cbb",
+      "packagedSHA256": "b1023097ae6c0e3c2b4d707bb557865e70538c3beb937f44c295259a067f6cbb"
+    },
+    "native-jpeg-proof.js": {
+      "upstreamSHA256": "1dd938a512006373d5ca3ecddc3fbeeeb10cfe4347bd09debb0acbd5fbb4b95a",
+      "packagedSHA256": "c0dd30afce44bee03746fa3974c38ad267aab88777b02d4b37bb77166caace0b"
+    },
+    "oauth-session.js": {
+      "upstreamSHA256": "374b426cad1a7d75b06c5f420010226e38727e35f204b3eaa082bf712e8a03b9",
+      "packagedSHA256": "175c0c66c86d9b1363da3bea40b03b0936a5034fe20fb9f1b431ebf583250912"
+    },
+    "primary-presence.js": {
+      "upstreamSHA256": "29257cb4b0d5bf8fde50b68597c65ae279abf7ca2524c07d50c9fbcb9c49c370",
+      "packagedSHA256": "e1b5117584e81f5593821465d741a2e3950a1e6034553a449dcd81641bd7137e"
+    },
+    "reactions.js": {
+      "upstreamSHA256": "e05d1234c3132dc3971af126e49d97864b1e23c7bca3390e37c6eadc2d872ad5",
+      "packagedSHA256": "fe8e5c28f947553da5abfee380215474fe7e53dfc4c5d1af0ddf74bac89ab9fb"
+    },
+    "release-boundary.js": {
+      "upstreamSHA256": "10923f0f2c5e800e8ac8ceb429a2ffe5f5ab608f07e6231d645910046442b7e4",
+      "packagedSHA256": "10923f0f2c5e800e8ac8ceb429a2ffe5f5ab608f07e6231d645910046442b7e4"
+    },
+    "release-controls.js": {
+      "upstreamSHA256": "05de65676ade2d64d04dcfbe34e0530ae5f36411d8d0b9abf26431ed3ed3f801",
+      "packagedSHA256": "05de65676ade2d64d04dcfbe34e0530ae5f36411d8d0b9abf26431ed3ed3f801"
+    },
+    "renew-credentials.js": {
+      "upstreamSHA256": "f9722a648c9e3cc210e5bda4e748facfa5ba3afc2ff96308652d705e7c51c4f2",
+      "packagedSHA256": "1365607cf413eee5c6af4f8d886b6a7de9052119bf2f965faebabfdb2f688c42"
+    },
+    "zoom-redirect-check.js": {
+      "upstreamSHA256": "17875fe89ec93ce0b48d46698212e94e2c19b0929787d9b30e4e2598471f26bc",
+      "packagedSHA256": "17875fe89ec93ce0b48d46698212e94e2c19b0929787d9b30e4e2598471f26bc"
+    }
+  }
+}

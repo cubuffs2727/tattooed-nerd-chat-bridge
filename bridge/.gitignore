@@ -1,0 +1,12 @@
+node_modules/
+data/
+config.json
+*.key
+*.pem
+*.cer
+*.p12
+*.pfx
+*.enc
+*.log
+*.tmp
+.DS_Store

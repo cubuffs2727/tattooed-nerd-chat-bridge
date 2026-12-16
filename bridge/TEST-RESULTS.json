@@ -1,0 +1,25 @@
+{
+  "release": "0.1.0",
+  "testedOn": "2026-12-16",
+  "node": "v24.24.0",
+  "platform": "Darwin",
+  "architecture": "arm64",
+  "isolatedSuite": {
+    "tests": 222,
+    "pass": 222,
+    "fail": 0,
+    "cancelled": 0,
+    "skipped": 0
+  },
+  "network": "Provider calls and network sockets blocked in the automated suite",
+  "installation": "Disposable fake home; LaunchAgent control mocked",
+  "identities": "Synthetic accounts; full DM/channel gateway also checked with different cross-platform email addresses",
+  "nativeJPEG": {
+    "compiled": true,
+    "decoded": true,
+    "proofVerified": true,
+    "width": 8,
+    "height": 8
+  },
+  "recipientAcceptance": "Not performed against a recipient organization; follow docs/TESTING.md"
+}
